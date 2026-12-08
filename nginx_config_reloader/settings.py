@@ -56,4 +56,8 @@ FORBIDDEN_CONFIG_REGEX = [
         "https://docs.hypernode.com/hypernode-platform/nginx/how-to-use-nginx.html\n",
     ),
     ("init_by_lua", "Usage of Lua initialization is not allowed.\n"),
+    (
+        r"lua_package_(c?path)",
+        "Usage of lua_package_path or lua_package_cpath is not allowed.\n",
+    ),
 ]
